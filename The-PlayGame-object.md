@@ -4,6 +4,7 @@ It receives a HashMap of Positions with their chesspieces from the ontology
 From this it creates
 1. A list of used positions
 2. A list of not used positions.
+
 It then creates a AchessGame. This object is given the HashMap of positions.
 This AchessGame contains boardpositions from a given ontology game.
 The AchessGame  transfers the current positions of the chess pieces to the AIMA chessboard
