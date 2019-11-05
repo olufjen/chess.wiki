@@ -15,3 +15,6 @@ It finally creates an initial state of the game with the initial gameboard and t
 The initial state creates a list of actions that are available for the chosen search algorithm.
 
 When a piece is moved a new ApieceMove object is created and placed in the list over moves.
+
+
+![bilde](C:\Users\bruker\Google Drive\privat\ontologies\chessgame.png)
