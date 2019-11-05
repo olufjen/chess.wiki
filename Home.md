@@ -1,7 +1,7 @@
 Welcome to the chess wiki!
 These Java programs aim to **utilize** ontologies describing the structure of chess and chess games
 The programs display a chessboard and chess pieces based on how they are described in the
-available ontology. The Chess ontology is described and maintained in two other ontologies:
+available ontology. The Chess ontology is described and maintained in two other repositories:
 * [Ontology basis](https://github.com/olufjen/ontology_basis/wiki), and
 * [Chessontology](https://github.com/olufjen/chessontology/wiki).
 
