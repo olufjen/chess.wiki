@@ -15,6 +15,7 @@ It finally creates an initial state of the game with the initial gameboard and t
 The initial state creates a list of actions that are available for the chosen search algorithm.
 
 When a piece is moved a new ApieceMove object is created and placed in the list over moves.
+The figure below shows how the playgame object is created when starting a game of chess;
 
 ![chessgame](https://user-images.githubusercontent.com/11501871/68198966-629f0000-ffbd-11e9-8199-46af47cb849e.PNG)
 
