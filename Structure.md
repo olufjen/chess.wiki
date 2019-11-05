@@ -1,1 +1,1 @@
-[Home](https://github.com/olufjen/chess/)
+[Home](https://github.com/olufjen/chess/wiki/)
