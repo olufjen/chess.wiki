@@ -1,0 +1,1 @@
+This is the central object of the chess game
