@@ -16,5 +16,6 @@ The initial state creates a list of actions that are available for the chosen se
 
 When a piece is moved a new ApieceMove object is created and placed in the list over moves.
 
+![chessgame](https://user-images.githubusercontent.com/11501871/68198966-629f0000-ffbd-11e9-8199-46af47cb849e.PNG)
 
-![bilde](C:\Users\bruker\Google Drive\privat\ontologies\chessgame.png)
+
