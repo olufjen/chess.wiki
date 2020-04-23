@@ -1,6 +1,6 @@
 This repository is the main repository for development of a chess-playing system that makes use of a chess ontology.
 The structure of this repository and the structure of the system attempts to follow a structure described in the book 
-[Artificial Intelligence A Modern Approach.](http://aima.cs.berkeley.edu/).
+[Artificial Intelligence A Modern Approach.](http://aima.cs.berkeley.edu/), and the AIMA framework that is available from this book.
 
 Other repositories describing other elements of the system are:
 
